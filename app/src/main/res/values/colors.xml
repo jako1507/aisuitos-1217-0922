@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="suit_bg">#181715</color>
+    <color name="suit_accent">#D97757</color>
+    <color name="suit_text">#ECEAE4</color>
+</resources>
